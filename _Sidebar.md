@@ -1,3 +1,3 @@
-- [Start](Home)
+- [Home](Home)
 - [Docker](Docker)
-- [Källkod på GitHub](https://github.com/pissmyran/dumpen#readme)
+- [Source on GitHub](https://github.com/pissmyran/dumpen#readme)

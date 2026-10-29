@@ -1,1 +1,1 @@
-Wikin speglas automatiskt från [repot](https://github.com/pissmyran/dumpen) (`README.md`, `docker/README.md` och `docs/`) vid varje merge till `main`. Ändra där; ändringar här skrivs över.
+This wiki is mirrored automatically from [the repo](https://github.com/pissmyran/dumpen) (`README.md`, `docker/README.md` and `docs/`) on every merge to `main`. Edit there; changes here are overwritten.
